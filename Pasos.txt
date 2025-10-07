@@ -1,0 +1,34 @@
+video 14 --
+video 15 --
+video 16 --Estructurar el código
+video 17 -- crear enlaces
+Video 18 -- poner iconos y imágenes
+video 19 -- formulario
+
+video 22 crea un archivo css y lo enlaza
+video 23 explica pixeles y bases para adaptar pagina para pantallas
+video 24 títulos ónix y suples
+video 25 escificidad en las clases de titulo y important
+video 26 formas de llamar colores en css
+VIDEO 27 -- tipos de letra
+
+video 28 --Normalize
+video 29 -- Estilo css
+video 30 --Displays
+video 31 -- raya nombre
+video 32 -- flexbox
+video 33 -- estilos para escribir css
+video 34 -- finalización de barra
+
+video 41 -- botón contactar
+video 42 -- comentar el código
+video 43 -- degradado css
+video 44 -- sombras css
+video 45 -- css grid 
+video 46 -- cuando usar css grid, flexbox y floats
+video 47 -- Finalizando la sección de servicios 
+Video 48 -- formulario
+video 49 --css a los inputs
+video 50 -- posicionando los inputs
+video 51 -- añadiendo un efecto de scroll
+video 52 --publicar un proyecto a netlify
